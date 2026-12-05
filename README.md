@@ -1,6 +1,8 @@
-# Procedural Node Generation System
+# Procedural Towers
 
-A TypeScript-based procedural generation system for creating dynamic, biome-specific 3D towers using Three.js. The system features customizable nodes, materials, decorations, and animations with a comprehensive parameter control system.
+A TypeScript and Three.js app that generates biome-specific 3D towers in the browser (forest, desert, ocean) from stacked procedural nodes, materials and decorations, with a dat.GUI panel for adjusting parameters live. The npm package is named `procedural-nodes`.
+
+**Status:** a small demo project, version 1.0.0, last code change December 2024. There are no tests. `npm run build` succeeds; `npm run lint` currently reports 5 errors and 2 warnings.
 
 ## Features
 
@@ -23,16 +25,16 @@ Three distinct biomes with unique characteristics:
 
 ### Prerequisites
 
-- Node.js (v14 or higher)
-- npm (v6 or higher)
+- Node.js 16 or later
+- npm
 
 ### Installation
 
 1. Clone the repository:
 
 ```bash
-git clone [repository-url]
-cd procedural-nodes
+git clone https://github.com/zachshallbetter/procedural-towers.git
+cd procedural-towers
 ```
 
 2. Install dependencies:
@@ -85,11 +87,15 @@ src/
 │   ├── NodeGenerator.ts   # Node creation
 │   └── DecorationGenerator.ts # Decoration system
 ├── controllers/
-│   └── ParameterController.ts # GUI controls
+│   ├── ParameterController.ts # GUI controls
+│   └── SceneControls.ts   # Orbit camera controls
 ├── config/
-│   └── parameters.ts      # Default parameters
+│   ├── parameters.ts      # Default parameters
+│   └── towers/index.ts    # Tower presets per biome
 └── main.ts               # Main application
 ```
+
+Also in the repository root: `reference/` and `stone-tower.png` (images that the app does not load) and `migrate.ps1` (a one-off PowerShell script from an earlier source reorganization; the app does not use it).
 
 ## Configuration
 
