@@ -1,6 +1,6 @@
 # Procedural Towers
 
-A TypeScript and Three.js app that generates biome-specific 3D towers in the browser (forest, desert, ocean) from stacked procedural nodes, materials and decorations, with a dat.GUI panel for adjusting parameters live. The npm package is named `procedural-nodes`.
+**Generate and explore biome-specific 3D towers in your browser.** The Three.js demo assembles towers from procedural parts and lets you adjust the result live. The npm package is named `procedural-nodes`.
 
 **Status:** a small demo project, version 1.0.0, last code change December 2024. There are no tests. `npm run build` and `npm run lint` succeed. ESLint reports two warnings for the `userData` types.
 
