@@ -192,9 +192,9 @@ export class DecorationGenerator {
   private static calculateDecorationPosition(node: Node, type: string): THREE.Vector3 {
     const { width, height, depth } = node.size;
 
-    let x = (Math.random() - 0.5) * width;
+    const x = (Math.random() - 0.5) * width;
     let y = (Math.random() - 0.5) * height;
-    let z = (Math.random() - 0.5) * depth;
+    const z = (Math.random() - 0.5) * depth;
 
     // Adjust position based on decoration type
     switch (type) {

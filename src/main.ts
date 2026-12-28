@@ -210,11 +210,12 @@ export class ProceduralScene {
 
       // Apply stack pattern with tier variations
       switch (params.tower.stackPattern) {
-        case 'alternating':
+        case 'alternating': {
           const rotationAmount = Math.PI / 4 * (1 + tierProgress * 0.5);
           nodeMesh.rotation.y = i % 2 ? rotationAmount : -rotationAmount;
           break;
-        case 'clustered':
+        }
+        case 'clustered': {
           const angle = i * Math.PI / 4;
           const radius = 0.5 * (1 + tierProgress * 0.5);
           nodeMesh.position.x = Math.cos(angle) * radius;
@@ -222,6 +223,7 @@ export class ProceduralScene {
           nodeMesh.rotation.x = (Math.random() - 0.5) * 0.1 * tierProgress;
           nodeMesh.rotation.z = (Math.random() - 0.5) * 0.1 * tierProgress;
           break;
+        }
       }
 
       // Add frustum culling
